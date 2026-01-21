@@ -1,9 +1,12 @@
-import React from 'react'
+import React from "react";
+import Counter from "./features/counter/Counter";
 
 const App = () => {
   return (
-    <div className='text-2xl font-bold'>App</div>
-  )
-}
+    <div className="flex justify-center h-screen items-center">
+      <Counter />
+    </div>
+  );
+};
 
-export default App
+export default App;
